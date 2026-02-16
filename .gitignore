@@ -1,0 +1,5 @@
+pcaps/
+passive_output/
+__pycache__/
+*.pcapng
+*.db
